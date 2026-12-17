@@ -1,5 +1,5 @@
 <p align="center">
- <img src="static/img/logofornow.png" alt="Fort Docs logo" width="380" />
+ <img src="static/img/banner.svg" alt="Fort Docs logo" width="380" />
 </p>
 
 # fort docs
